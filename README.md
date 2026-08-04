@@ -13,11 +13,3 @@
 </div>
 
 <br>
-
-### 📊 Atividade no GitHub | GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anacarolinemenezes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A11224&icon_color=C0C0C0&text_color=E6EDF3&ring_color=A11224" alt="Ana Caroline's GitHub statistics">
-</div>
-
-<br>
