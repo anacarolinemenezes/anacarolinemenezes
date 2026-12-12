@@ -1,0 +1,34 @@
+<svg width="1000" height="180" viewBox="0 0 1000 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ana Caroline Pinheiro Menezes de Amorim</title>
+  <desc id="desc">Nome de Ana Caroline sobre veludo preto, acompanhado por uma pequena abelha em forma de broche.</desc>
+
+  <rect width="1000" height="180" fill="#08070A" />
+
+  <!-- textura discreta de veludo; não é um degradê -->
+  <g stroke="#261923" stroke-width="1" opacity="0.34">
+    <path d="M0 31C166 16 298 45 468 29C641 13 812 42 1000 24" />
+    <path d="M0 149C181 164 333 135 503 151C678 167 837 137 1000 156" />
+    <path d="M84 0C118 39 111 133 76 180M918 0C883 41 890 135 925 180" />
+  </g>
+
+  <text x="500" y="91" text-anchor="middle" fill="#F1EAF2"
+        font-family="Didot, 'Bodoni MT', 'Bodoni 72', 'Cormorant Garamond', 'Times New Roman', serif"
+        font-size="37" font-weight="500" letter-spacing="0.35">Ana Caroline Pinheiro Menezes de Amorim</text>
+
+  <!-- pequena abelha-broche -->
+  <g transform="translate(500 127)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-3 -5C-12 -17 -29 -16 -33 -7C-27 2 -15 4 -3 0Z" fill="#D8D1E5" stroke="#D5CED8" stroke-width="1.15" />
+    <path d="M3 -5C12 -17 29 -16 33 -7C27 2 15 4 3 0Z" fill="#D8D1E5" stroke="#D5CED8" stroke-width="1.15" />
+    <path d="M-3 -4L-27 -8L-15 2M3 -4L27 -8L15 2" stroke="#8D789C" stroke-width="0.85" />
+    <path d="M-20 -14L-15 2M20 -14L15 2" stroke="#F5EFF7" stroke-width="0.65" />
+    <circle cx="-18" cy="-9" r="1.15" fill="#F5EFF7" />
+    <circle cx="18" cy="-9" r="1.15" fill="#F5EFF7" />
+    <path d="M-2 -8C-5 -12 -5 -15 -2 -18M2 -8C5 -12 5 -15 2 -18" stroke="#C9BCCE" stroke-width="0.9" />
+    <circle cx="-2" cy="-18" r="1" fill="#D9AC3F" />
+    <circle cx="2" cy="-18" r="1" fill="#D9AC3F" />
+    <circle cy="-7" r="5.2" fill="#171318" stroke="#D9AC3F" stroke-width="1.1" />
+    <path d="M0 -1C-7 0 -7 9 0 14C7 9 7 0 0 -1Z" fill="#171318" stroke="#D9AC3F" stroke-width="1.1" />
+    <path d="M-5 3C-2 5 2 5 5 3M-5 8C-2 10 2 10 5 8" stroke="#D9AC3F" stroke-width="2" />
+    <path d="M0 0L-2.2 4L0 7L2.2 4L0 0Z" fill="#F5D778" stroke="#FFF1B4" stroke-width="0.45" />
+  </g>
+</svg>
