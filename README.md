@@ -15,7 +15,7 @@
   <img src="./assets/jewel-divider.svg" width="48%" alt="Divisor decorativo com broche de abelha" />
   <h2>toolbox</h2>
   <p>Tecnologias que venho utilizando nos meus estudos e projetos.</p>
-  <img src="./assets/toolbox.svg" width="84%" alt="Coleção de joias com HTML, CSS, JavaScript, C, Git, GitHub, Figma e VS Code" />
+  <img src="./assets/toolbox.svg" width="84%" alt="Coleção de joias com HTML, CSS, JavaScript, C, Git, GitHub e Figma" />
 </div>
 
 <br />
